@@ -1,3 +1,48 @@
+import pythonIcon from "../assets/icons/iconify/python.svg";
+import cIcon from "../assets/icons/iconify/c.svg";
+import cppIcon from "../assets/icons/iconify/cpp.svg";
+import javaIcon from "../assets/icons/iconify/java.svg";
+import javascriptIcon from "../assets/icons/iconify/javascript.svg";
+import sqlIcon from "../assets/icons/iconify/sql.svg";
+import reactIcon from "../assets/icons/iconify/react.svg";
+import nextjsIcon from "../assets/icons/iconify/nextjs.svg";
+import htmlIcon from "../assets/icons/iconify/html.svg";
+import cssIcon from "../assets/icons/iconify/css.svg";
+import tailwindcssIcon from "../assets/icons/iconify/tailwindcss.svg";
+import djangoIcon from "../assets/icons/iconify/django.svg";
+import fastapiIcon from "../assets/icons/iconify/fastapi.svg";
+import flaskIcon from "../assets/icons/iconify/flask.svg";
+import nodejsIcon from "../assets/icons/iconify/nodejs.svg";
+import restApiIcon from "../assets/icons/iconify/rest-api.svg";
+import swaggerIcon from "../assets/icons/iconify/swagger.svg";
+import tensorflowIcon from "../assets/icons/iconify/tensorflow.svg";
+import opencvIcon from "../assets/icons/iconify/opencv.svg";
+import yoloIcon from "../assets/icons/iconify/yolo.svg";
+import faceRecognitionIcon from "../assets/icons/iconify/face-recognition.svg";
+import faissIcon from "../assets/icons/iconify/faiss.svg";
+import postgresqlIcon from "../assets/icons/iconify/postgresql.svg";
+import mysqlIcon from "../assets/icons/iconify/mysql.svg";
+import mongodbIcon from "../assets/icons/iconify/mongodb.svg";
+import esp32Icon from "../assets/icons/iconify/esp32.svg";
+import raspberryPiIcon from "../assets/icons/iconify/raspberry-pi.svg";
+import arduinoIcon from "../assets/icons/iconify/arduino.svg";
+import gitIcon from "../assets/icons/iconify/git.svg";
+import githubIcon from "../assets/icons/iconify/github.svg";
+import dockerIcon from "../assets/icons/iconify/docker.svg";
+import linuxIcon from "../assets/icons/iconify/linux.svg";
+import figmaIcon from "../assets/icons/iconify/figma.svg";
+import globeIcon from "../assets/icons/iconify/globe.svg";
+import engineeringIcon from "../assets/icons/iconify/engineering.svg";
+import inviteIcon from "../assets/icons/iconify/invite.svg";
+import linkedinIcon from "../assets/icons/iconify/linkedin.svg";
+import pdfIcon from "../assets/icons/iconify/pdf.svg";
+import milkIcon from "../assets/icons/iconify/milk.svg";
+import databaseIcon from "../assets/icons/iconify/database.svg";
+import mindMapIcon from "../assets/icons/iconify/mind-map.svg";
+import smartphoneTabletIcon from "../assets/icons/iconify/smartphone-tablet.svg";
+import hamburgerIcon from "../assets/icons/iconify/hamburger.svg";
+import calculatorIcon from "../assets/icons/iconify/calculator.svg";
+
 export const personalInfo = {
     name: "Srishanth",
     initials: "S",
@@ -20,46 +65,46 @@ export const personalInfo = {
 };
 
 export const skills = [
-    { name: "Python", type: "Language", imageUrl: "https://api.iconify.design/logos:python.svg" },
-    { name: "C", type: "Language", imageUrl: "https://api.iconify.design/logos:c.svg" },
-    { name: "C++", type: "Language", imageUrl: "https://api.iconify.design/logos:c-plusplus.svg" },
-    { name: "Java", type: "Language", imageUrl: "https://api.iconify.design/logos:java.svg" },
-    { name: "JavaScript", type: "Language", imageUrl: "https://api.iconify.design/logos:javascript.svg" },
-    { name: "SQL", type: "Language", imageUrl: "https://api.iconify.design/carbon:sql.svg?color=%233178c6" },
-    { name: "React", type: "Frontend", imageUrl: "https://api.iconify.design/logos:react.svg" },
-    { name: "Next.js", type: "Frontend", imageUrl: "https://api.iconify.design/logos:nextjs-icon.svg" },
-    { name: "HTML", type: "Frontend", imageUrl: "https://api.iconify.design/logos:html-5.svg" },
-    { name: "CSS", type: "Frontend", imageUrl: "https://api.iconify.design/logos:css-3.svg" },
-    { name: "Tailwind CSS", type: "Frontend", imageUrl: "https://api.iconify.design/logos:tailwindcss-icon.svg" },
-    { name: "Django", type: "Backend", imageUrl: "https://api.iconify.design/logos:django-icon.svg" },
-    { name: "FastAPI", type: "Backend", imageUrl: "https://api.iconify.design/devicon:fastapi.svg" },
-    { name: "Flask", type: "Backend", imageUrl: "https://api.iconify.design/logos:flask.svg" },
-    { name: "Node.js", type: "Backend", imageUrl: "https://api.iconify.design/logos:nodejs-icon.svg" },
-    { name: "REST APIs", type: "Backend", imageUrl: "https://api.iconify.design/dashicons:rest-api.svg?color=%233178c6" },
-    { name: "Swagger/OpenAPI", type: "Backend", imageUrl: "https://api.iconify.design/logos:swagger.svg" },
-    { name: "TensorFlow", type: "AI/ML", imageUrl: "https://api.iconify.design/logos:tensorflow.svg" },
-    { name: "OpenCV", type: "AI/ML", imageUrl: "https://api.iconify.design/logos:opencv.svg" },
-    { name: "YOLOv8", type: "AI/ML", imageUrl: "https://api.iconify.design/carbon:machine-learning-model.svg?color=%23ff9900" },
-    { name: "ArcFace", type: "AI/ML", imageUrl: "https://api.iconify.design/icon-park:face-recognition.svg" },
-    { name: "FAISS", type: "AI/ML", imageUrl: "https://api.iconify.design/carbon:data-blob.svg?color=%230055ff" },
-    { name: "PostgreSQL", type: "Database", imageUrl: "https://api.iconify.design/logos:postgresql.svg" },
-    { name: "MySQL", type: "Database", imageUrl: "https://api.iconify.design/logos:mysql.svg" },
-    { name: "MongoDB", type: "Database", imageUrl: "https://api.iconify.design/logos:mongodb-icon.svg" },
-    { name: "ESP32", type: "Embedded & IoT", imageUrl: "https://api.iconify.design/memory:chip.svg?color=%23e60000" },
-    { name: "Raspberry Pi", type: "Embedded & IoT", imageUrl: "https://api.iconify.design/logos:raspberry-pi.svg" },
-    { name: "Arduino", type: "Embedded & IoT", imageUrl: "https://api.iconify.design/logos:arduino.svg" },
-    { name: "Git", type: "Tools", imageUrl: "https://api.iconify.design/logos:git-icon.svg" },
-    { name: "GitHub", type: "Tools", imageUrl: "https://api.iconify.design/mdi:github.svg" },
-    { name: "Docker", type: "Tools", imageUrl: "https://api.iconify.design/logos:docker-icon.svg" },
-    { name: "Linux", type: "Tools", imageUrl: "https://api.iconify.design/logos:linux-tux.svg" },
-    { name: "Figma", type: "Tools", imageUrl: "https://api.iconify.design/logos:figma.svg" }
+    { name: "Python", type: "Language", imageUrl: pythonIcon },
+    { name: "C", type: "Language", imageUrl: cIcon },
+    { name: "C++", type: "Language", imageUrl: cppIcon },
+    { name: "Java", type: "Language", imageUrl: javaIcon },
+    { name: "JavaScript", type: "Language", imageUrl: javascriptIcon },
+    { name: "SQL", type: "Language", imageUrl: sqlIcon },
+    { name: "React", type: "Frontend", imageUrl: reactIcon },
+    { name: "Next.js", type: "Frontend", imageUrl: nextjsIcon },
+    { name: "HTML", type: "Frontend", imageUrl: htmlIcon },
+    { name: "CSS", type: "Frontend", imageUrl: cssIcon },
+    { name: "Tailwind CSS", type: "Frontend", imageUrl: tailwindcssIcon },
+    { name: "Django", type: "Backend", imageUrl: djangoIcon },
+    { name: "FastAPI", type: "Backend", imageUrl: fastapiIcon },
+    { name: "Flask", type: "Backend", imageUrl: flaskIcon },
+    { name: "Node.js", type: "Backend", imageUrl: nodejsIcon },
+    { name: "REST APIs", type: "Backend", imageUrl: restApiIcon },
+    { name: "Swagger/OpenAPI", type: "Backend", imageUrl: swaggerIcon },
+    { name: "TensorFlow", type: "AI/ML", imageUrl: tensorflowIcon },
+    { name: "OpenCV", type: "AI/ML", imageUrl: opencvIcon },
+    { name: "YOLOv8", type: "AI/ML", imageUrl: yoloIcon },
+    { name: "ArcFace", type: "AI/ML", imageUrl: faceRecognitionIcon },
+    { name: "FAISS", type: "AI/ML", imageUrl: faissIcon },
+    { name: "PostgreSQL", type: "Database", imageUrl: postgresqlIcon },
+    { name: "MySQL", type: "Database", imageUrl: mysqlIcon },
+    { name: "MongoDB", type: "Database", imageUrl: mongodbIcon },
+    { name: "ESP32", type: "Embedded & IoT", imageUrl: esp32Icon },
+    { name: "Raspberry Pi", type: "Embedded & IoT", imageUrl: raspberryPiIcon },
+    { name: "Arduino", type: "Embedded & IoT", imageUrl: arduinoIcon },
+    { name: "Git", type: "Tools", imageUrl: gitIcon },
+    { name: "GitHub", type: "Tools", imageUrl: githubIcon },
+    { name: "Docker", type: "Tools", imageUrl: dockerIcon },
+    { name: "Linux", type: "Tools", imageUrl: linuxIcon },
+    { name: "Figma", type: "Tools", imageUrl: figmaIcon }
 ];
 
 export const experiences = [
     {
         title: "Software Development Intern",
         company_name: "Pinesphere Solutions Pvt. Ltd.",
-        icon: "https://api.iconify.design/flat-color-icons:globe.svg",
+        icon: globeIcon,
         iconBg: "#accbe1",
         date: "July 2026 - Sept 2026",
         points: [
@@ -70,7 +115,7 @@ export const experiences = [
     {
         title: "Automation Development Intern",
         company_name: "Struzon Technologies Pvt. Ltd.",
-        icon: "https://api.iconify.design/flat-color-icons:engineering.svg",
+        icon: engineeringIcon,
         iconBg: "#fbc3bc",
         date: "Sept 2026 - Current",
         points: [
@@ -83,83 +128,83 @@ export const experiences = [
 export const socialLinks = [
     {
         name: 'Contact',
-        iconUrl: "https://api.iconify.design/flat-color-icons:invite.svg",
+        iconUrl: inviteIcon,
         link: 'mailto:srishanth232007@gmail.com',
     },
     {
         name: 'GitHub',
-        iconUrl: "https://api.iconify.design/mdi:github.svg",
+        iconUrl: githubIcon,
         link: 'https://github.com/Srishanth-023/',
     },
     {
         name: 'LinkedIn',
-        iconUrl: "https://api.iconify.design/devicon:linkedin.svg",
+        iconUrl: linkedinIcon,
         link: 'https://www.linkedin.com/in/sri-shanth-0520a9315/',
     }
 ];
 
 export const projects = [
     {
-        iconUrl: "https://api.iconify.design/vscode-icons:file-type-pdf2.svg",
+        iconUrl: pdfIcon,
         theme: 'btn-back-red',
         name: 'Struzon: Steel Structural Engineering PDF QA',
-        description: 'Industrial PDF quality-assurance platform that automates analysis and validation of steel structural engineering drawings (uppercase/capitalization checks, title block, reference number, sheet number consistency, main member, Hilti checks, text legibility, asterisk, profile and callout validation, vertical brace callout detection, shop and erection drawing analysis, client-specific QA pipelines, automated PDF output with error markers). Clients: BZI, Lockport, Staley Steel. Tech: Python, PDF Processing, Computer Vision, Automation, Full-Stack Development.',
+        description: 'Industrial PDF quality-assurance platform automating structural steel drawing checks with error-marked PDF outputs. Built for clients like BZI, Lockport, and Staley Steel using Python and Computer Vision.',
         link: 'https://github.com/STRUZON-TECHNOLOGIES-PVT-LTD',
     },
     {
-        iconUrl: "https://api.iconify.design/fluent-emoji-flat:glass-of-milk.svg",
+        iconUrl: milkIcon,
         theme: 'btn-back-green',
         name: 'AI-Based Milk Microbial Detection System',
-        description: 'Portable AI system estimating the microbial quality of milk in about 10–15 minutes using computer vision, spectral sensing, embedded hardware, and ML on resazurin color change. Workflow: sample prep → resazurin treatment → ~37°C control → periodic image capture → HSV and Lab color analysis → concentration estimate → Fresh/Acceptable/Spoiled classification → display → backend transmission. Hardware: Raspberry Pi 3 Model B+, Arducam OV5647, ESP32, AS7341 Spectral Color Sensor, OLED/LCD. Tech: Python, TensorFlow, OpenCV, ESP32, Raspberry Pi, Django, Computer Vision, IoT.',
+        description: 'Portable AI system estimating milk microbial quality in 10–15 minutes from resazurin color changes. Built using computer vision, spectral sensing, Raspberry Pi, ESP32, TensorFlow, OpenCV, and Django.',
         link: 'https://github.com/Srishanth-023/Portable-Milk-Analyzer',
     },
     {
-        iconUrl: "https://api.iconify.design/flat-color-icons:database.svg",
+        iconUrl: databaseIcon,
         theme: 'btn-back-blue',
         name: 'Pinesphere ERP / SIMP',
-        description: 'Internship and Placement Management SaaS platform; I worked primarily on middleware and backend. Architecture: Module Documentation → Database Schema → SQLAlchemy Models → Schemas → Repository → Service → Router → Swagger → Frontend. Tech: FastAPI, Next.js, PostgreSQL, SQLAlchemy, REST APIs, Swagger.',
+        description: 'Internship and Placement Management SaaS platform focused on middleware and modular backend architecture from schemas to Swagger docs. Built with FastAPI, Next.js, PostgreSQL, SQLAlchemy, and REST APIs.',
         link: 'https://github.com/Pinesphere-Dev',
     },
     {
-        iconUrl: "https://api.iconify.design/flat-color-icons:mind-map.svg",
+        iconUrl: mindMapIcon,
         theme: 'btn-back-pink',
         name: 'Mirakle',
-        description: 'Full-stack web app with Django and React (backend, frontend, authentication, login/registration, database integration, UI/UX). Tech: Django, React, JavaScript, MySQL, HTML, CSS.',
+        description: 'Full-stack web application built with Django and React featuring secure user authentication, login and registration flows, responsive UI/UX, and full database integration using JavaScript, MySQL, HTML, and CSS.',
         link: 'https://github.com/joedanields/Mirakle',
     },
     {
-        iconUrl: "https://api.iconify.design/flat-color-icons:smartphone-tablet.svg",
+        iconUrl: smartphoneTabletIcon,
         theme: 'btn-back-black',
         name: 'Charm Hangly',
-        description: 'A cross-platform application for Windows and Mobile featuring animated charms hanging from ropes with physics-based movement (70+ charms, multiple rope styles, multiple charms per cord, physics simulation, custom PNG charms). Tech: C#, .NET, Physics Simulation.',
+        description: 'Cross-platform application for Windows and Mobile bringing over 70 animated charms to life with real-time rope physics, multiple cord styles, multi-charm support, and custom PNGs built in C# and .NET.',
         link: 'https://charm-hangly.vercel.app/',
     },
     {
-        iconUrl: "https://api.iconify.design/icon-park:face-recognition.svg",
+        iconUrl: faceRecognitionIcon,
         theme: 'btn-back-yellow',
         name: 'Facial Recognition Attendance System',
-        description: 'AI attendance system using facial recognition; built at a hackathon and helped our team win at BIT in 2025. Tech: Python, Computer Vision, Facial Recognition, AI/ML.',
+        description: 'AI-powered attendance system using real-time facial recognition to automate identity verification and logging. Developed during the 2025 BIT hackathon, helping our team win using Python, Computer Vision, and AI/ML.',
         link: 'https://github.com/Srishanth-023/BIT-25',
     },
     {
-        iconUrl: "https://api.iconify.design/fluent-emoji-flat:hamburger.svg",
+        iconUrl: hamburgerIcon,
         theme: 'btn-back-red',
         name: 'KgBites',
-        description: 'Canteen management platform built for the IPS Tech Community. Tech: Django, React, PostgreSQL.',
+        description: 'Full-stack canteen management platform engineered for the IPS Tech Community to streamline campus canteen operations and daily workflows. Built using Django, React, and a PostgreSQL database.',
         link: 'https://github.com/Santhosh-I/KgBites',
     },
     {
-        iconUrl: "https://api.iconify.design/logos:django-icon.svg",
+        iconUrl: djangoIcon,
         theme: 'btn-back-green',
         name: 'Django Blog',
-        description: 'Full-stack blogging platform. Tech: Python, Django, MySQL, HTML, CSS, JavaScript.',
+        description: 'Full-stack blogging web application supporting publishing, managing, and reading posts through a clean interface and structured relational storage. Built using Python, Django, MySQL, HTML, CSS, and JavaScript.',
         link: 'https://github.com/Srishanth-023/myapp',
     },
     {
-        iconUrl: "https://api.iconify.design/flat-color-icons:calculator.svg",
+        iconUrl: calculatorIcon,
         theme: 'btn-back-blue',
         name: 'Flask Math Website',
-        description: 'Flask web app for mathematical operations and interactive functionality. Tech: Python, Flask, HTML, CSS, JavaScript.',
+        description: 'Interactive web application built to perform mathematical operations and provide responsive browser-based calculation tools. Powered by Python and Flask on the backend with HTML, CSS, and JavaScript.',
         link: 'https://mathx.onrender.com/',
     }
 ];
