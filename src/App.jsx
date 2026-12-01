@@ -8,6 +8,7 @@ import PageLoader from './components/PageLoader';
 const Home = lazy(() => import('./pages/Home'));
 const About = lazy(() => import('./pages/About'));
 const Projects = lazy(() => import('./pages/Projects'));
+const Products = lazy(() => import('./pages/Products'));
 const Contact = lazy(() => import('./pages/Contact'));
 
 const App = () => {
@@ -26,6 +27,7 @@ const App = () => {
                     <Routes>
                       <Route path='/about' element={<About />} />
                       <Route path='/projects' element={<Projects />} />
+                      <Route path='/products' element={<Products />} />
                       <Route path='/contact' element={<Contact />} />
                     </Routes>
                     <Footer />

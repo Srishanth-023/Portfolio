@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="quill-grad" x1="14" y1="8" x2="34" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#059669" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="9" width="32" height="30" rx="6" stroke="#065F46" stroke-width="1.5" stroke-opacity="0.28"/>
+  <path d="M24 7.5L33.5 24.5L28 36H20L14.5 24.5L24 7.5Z" fill="url(#quill-grad)" stroke="#064E3B" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M24 8.5V22" stroke="#064E3B" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="24" cy="24" r="2.5" fill="#ECFDF5" stroke="#064E3B" stroke-width="1.7"/>
+  <path d="M17.5 40.5H30.5" stroke="#064E3B" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

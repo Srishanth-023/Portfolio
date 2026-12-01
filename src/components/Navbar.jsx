@@ -17,12 +17,15 @@ const Navbar = () => {
           <div className="cube-face cube-bottom">S</div>
         </div>
       </NavLink>
-      <nav className='flex text-lg gap-7 font-medium'>
+      <nav className='flex text-lg gap-5 sm:gap-7 font-medium'>
         <NavLink to='/about' className={({ isActive }) => isActive ? "text-blue-600" : "text-black" }>
           About
         </NavLink>
         <NavLink to='/projects' className={({ isActive }) => isActive ? "text-blue-600" : "text-black"}>
           Projects
+        </NavLink>
+        <NavLink to='/products' className={({ isActive }) => isActive ? "text-blue-600" : "text-black"}>
+          Products
         </NavLink>
       </nav>
     </header>

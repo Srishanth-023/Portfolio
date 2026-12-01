@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="face-mesh" x1="15" y1="12" x2="33" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1C1917" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="face-scan" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 15V10C8 8.9 8.9 8 10 8H15M33 8H38C39.1 8 40 8.9 40 10V15M40 33V38C40 39.1 39.1 40 38 40H33M15 40H10C8.9 40 8 39.1 8 38V33" stroke="#1C1917" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M16 15.5C16 11.8 19.6 11 24 11C28.4 11 32 11.8 32 15.5V24.5C32 30.2 28.4 35.2 24 36.5C19.6 35.2 16 30.2 16 24.5V15.5Z" fill="url(#face-mesh)" stroke="#292524" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M19.5 21L24 23.5L28.5 21M24 23.5V29.5M20.5 31C22.4 32.3 25.6 32.3 27.5 31" stroke="#292524" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <circle cx="19.5" cy="21" r="1.7" fill="#D97706"/>
+  <circle cx="28.5" cy="21" r="1.7" fill="#D97706"/>
+  <path d="M9.5 24.5H38.5" stroke="url(#face-scan)" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="gen-doc" x1="10" y1="8" x2="32" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF1F2" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FECDD3" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="gen-seal" x1="25" y1="22" x2="39" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect x="9.5" y="7.5" width="24" height="31" rx="4" fill="url(#gen-doc)" stroke="#881337" stroke-width="2"/>
+  <path d="M15 15.5H28M15 21H26M15 26.5H22" stroke="#9F1239" stroke-width="2" stroke-linecap="round"/>
+  <path d="M29 33L27.5 41.5L32 39L36.5 41.5L35 33" fill="#E11D48" stroke="#881337" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="29.5" r="6.8" fill="url(#gen-seal)" stroke="#881337" stroke-width="1.8"/>
+  <path d="M29.2 29.6L31.1 31.5L35.1 27.5" stroke="#FFF1F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

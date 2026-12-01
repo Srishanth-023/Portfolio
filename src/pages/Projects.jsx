@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 import { CTA } from "../components";
-import { projects } from "../constants";
+import { personalInfo, projects, seeMorePortalIcon } from "../constants";
 import { arrow } from "../assets/icons";
 
 const Projects = () => {
@@ -25,13 +25,13 @@ const Projects = () => {
       <div className='flex flex-wrap my-20 gap-16'>
         {projects.map((project) => (
           <div className='lg:w-[400px] w-full' key={project.name}>
-            <div className='block-container w-12 h-12'>
-              <div className={`btn-back rounded-xl ${project.theme}`} />
-              <div className='btn-front rounded-xl flex justify-center items-center'>
+            <div className='block-container w-14 h-14'>
+              <div className={`btn-back rounded-2xl ${project.theme}`} />
+              <div className='btn-front rounded-2xl border border-white/70 bg-white/45 shadow-[0_8px_20px_-6px_rgba(15,23,42,0.18)] flex justify-center items-center'>
                 <img
                   src={project.iconUrl}
-                  alt='threads'
-                  className='w-1/2 h-1/2 object-contain'
+                  alt={project.name}
+                  className='w-[64%] h-[64%] object-contain drop-shadow-sm'
                 />
               </div>
             </div>
@@ -59,6 +59,46 @@ const Projects = () => {
             </div>
           </div>
         ))}
+
+        <div className='lg:w-[400px] w-full rounded-2xl border-2 border-dashed border-blue-300/90 bg-gradient-to-br from-white/80 via-blue-50/50 to-sky-100/40 p-6 flex flex-col justify-between shadow-sm transition-all duration-300 hover:border-blue-500 hover:shadow-md'>
+          <div>
+            <div className='block-container w-14 h-14'>
+              <div className='btn-back rounded-2xl btn-back-blue' />
+              <div className='btn-front rounded-2xl border border-white/70 bg-white/45 shadow-[0_8px_20px_-6px_rgba(15,23,42,0.18)] flex justify-center items-center'>
+                <img
+                  src={seeMorePortalIcon}
+                  alt='See More on GitHub'
+                  className='w-[64%] h-[64%] object-contain drop-shadow-sm'
+                />
+              </div>
+            </div>
+
+            <div className='mt-5 flex flex-col'>
+              <h4 className='text-2xl font-poppins font-semibold text-slate-900'>
+                See More
+              </h4>
+              <p className='mt-2 text-slate-500'>
+                Explore more of my open-source repositories, AI prototypes, hackathon builds, and developer experiments on GitHub. Visit my profile to browse all public projects and ongoing work.
+              </p>
+            </div>
+          </div>
+
+          <div className='mt-5 flex items-center gap-2 font-poppins'>
+            <Link
+              to={personalInfo.github}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='font-semibold text-blue-600'
+            >
+              GitHub
+            </Link>
+            <img
+              src={arrow}
+              alt='arrow'
+              className='w-4 h-4 object-contain'
+            />
+          </div>
+        </div>
       </div>
 
       <hr className='border-slate-200' />

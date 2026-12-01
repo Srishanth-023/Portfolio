@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="cloche-grad" x1="10" y1="16" x2="38" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+  </defs>
+  <path d="M18.5 13C17.2 10.8 18.8 8.5 17.5 6.5M24 11.5C22.8 9.2 24.5 7 23.3 5M29.5 13C28.2 10.8 29.8 8.5 28.5 6.5" stroke="#E11D48" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <circle cx="24" cy="15.5" r="2.2" fill="#FFF1F2" stroke="#881337" stroke-width="1.8"/>
+  <path d="M10.5 32.5C10.5 25.04 16.54 19 24 19C31.46 19 37.5 25.04 37.5 32.5H10.5Z" fill="url(#cloche-grad)" stroke="#881337" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M15.5 28.5A9 9 0 0 1 22 22.8" stroke="#FFF1F2" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M7.5 36H40.5" stroke="#881337" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M13 39.8H35" stroke="#E11D48" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.6"/>
+</svg>

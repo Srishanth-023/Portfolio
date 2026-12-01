@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bug-carapace" x1="17" y1="16" x2="31" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="16.5" stroke="#065F46" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="0.5"/>
+  <path d="M24 5V9.5M24 38.5V43M5 24H9.5M38.5 24H43" stroke="#0D9488" stroke-width="2" stroke-linecap="round"/>
+  <path d="M19.5 14L17 11M28.5 14L31 11M13 21.5H17M31 21.5H35M12.5 27.5H17M31 27.5H35.5M14.5 33.5L18 31M33.5 33.5L30 31" stroke="#064E3B" stroke-width="1.9" stroke-linecap="round"/>
+  <rect x="17" y="15.5" width="14" height="19" rx="7" fill="url(#bug-carapace)" stroke="#064E3B" stroke-width="2"/>
+  <path d="M18 22H30M24 22V34.5" stroke="#ECFDF5" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85"/>
+  <circle cx="24" cy="18.5" r="1.4" fill="#6EE7B7"/>
+</svg>

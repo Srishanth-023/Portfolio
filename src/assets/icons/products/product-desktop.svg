@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="prod-desk-bg" x1="8" y1="9" x2="40" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="prod-desk-core" x1="18" y1="16" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="9.5" width="34" height="24" rx="4.5" fill="url(#prod-desk-bg)" stroke="#0F172A" stroke-width="2.1"/>
+  <path d="M7 16H41" stroke="#0F172A" stroke-width="1.6" stroke-opacity="0.45"/>
+  <circle cx="11.5" cy="12.8" r="1.2" fill="#0F172A"/>
+  <circle cx="15.5" cy="12.8" r="1.2" fill="#0284C7"/>
+  <path d="M24 19L30 24.5L24 30L18 24.5L24 19Z" fill="url(#prod-desk-core)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M18.5 38.5H29.5M24 33.5V38.5" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
