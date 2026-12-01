@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Page not found | Srishanth</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 1.25rem;
+        background: #f5f7f9;
+        color: #0f172a;
+        font-family: system-ui, sans-serif;
+      }
+      main {
+        width: min(100%, 32rem);
+        padding: clamp(1.5rem, 8vw, 3rem);
+        border: 1px solid #e2e8f0;
+        border-radius: 1.5rem;
+        background: #fff;
+        text-align: center;
+      }
+      .code {
+        margin: 0 0 0.75rem;
+        color: #1d4ed8;
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+      h1 { margin: 0; font-size: clamp(1.875rem, 6vw, 3rem); }
+      .description { max-width: 20rem; margin: 1rem auto 0; color: #475569; line-height: 1.6; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 2rem; }
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        padding: 0.625rem 1rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 0.5rem;
+        color: #1d4ed8;
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      a:hover { background: #eff6ff; }
+      a:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+      .primary { border-color: #1d4ed8; background: #1d4ed8; color: #fff; }
+      .primary:hover { border-color: #1e40af; background: #1e40af; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code">404</p>
+      <h1>Page not found</h1>
+      <p class="description">The page you were looking for may have moved or the link may be out of date.</p>
+      <nav aria-label="Portfolio links">
+        <a class="primary" href="/Portfolio/">Back to home</a>
+        <a href="/Portfolio/#/projects">Browse projects</a>
+      </nav>
+    </main>
+  </body>
+</html>

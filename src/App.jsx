@@ -1,6 +1,5 @@
 import {
   HashRouter as Router,
-  Navigate,
   Outlet,
   Route,
   Routes,
@@ -11,6 +10,7 @@ import { ErrorBoundary } from "react-error-boundary";
 
 import { ErrorFallback, Footer, Navbar } from "./components";
 import PageLoader from "./components/PageLoader";
+import NotFound from "./pages/NotFound";
 import {
   loadAbout,
   loadContact,
@@ -85,8 +85,8 @@ const App = () => {
               <Route path='/projects' element={<Projects />} />
               <Route path='/products' element={<Products />} />
               <Route path='/contact' element={<Contact />} />
+              <Route path='*' element={<NotFound />} />
             </Route>
-            <Route path='*' element={<Navigate to='/' replace />} />
           </Routes>
         </Router>
       </ErrorBoundary>
