@@ -10,6 +10,7 @@ const Home = () => {
   const [currentStage, setCurrentStage] = useState(1);
   const [isRotating, setIsRotating] = useState(false);
   const [isPlayingMusic, setIsPlayingMusic] = useState(false);
+  const [canvasReady, setCanvasReady] = useState(false);
 
   useEffect(() => {
     if (isPlayingMusic) {
@@ -64,15 +65,16 @@ const Home = () => {
   const [islandScale, islandPosition] = adjustIslandForScreenSize();
 
   return (
-    <section className='w-full h-screen relative'>
+    <section className='w-full h-screen relative bg-gradient-to-b from-[#8cc8f8] via-[#bde1fc] to-[#e6f3ff]'>
       <div className='absolute top-12 left-0 right-0 z-10 flex items-center justify-center'>
         {currentStage && <HomeInfo currentStage={currentStage} />}
       </div>
 
       <Canvas
-        className={`w-full h-screen bg-transparent ${
-          isRotating ? "cursor-grabbing" : "cursor-grab"
-        }`}
+        onCreated={() => requestAnimationFrame(() => setCanvasReady(true))}
+        className={`w-full h-screen bg-transparent transition-opacity duration-500 ${
+          canvasReady ? "opacity-100" : "opacity-0"
+        } ${isRotating ? "cursor-grabbing" : "cursor-grab"}`}
         camera={{ near: 0.1, far: 1000 }}
         dpr={[1, 2]}
       >

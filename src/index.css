@@ -51,7 +51,7 @@ body:has(.card[data-color="green"]:hover) {
   }
 
   .header {
-    @apply flex justify-between items-center sm:px-16 px-8 py-4 w-full absolute top-0 bg-transparent z-10 right-0 left-0;
+    @apply flex justify-between items-center sm:px-16 px-8 py-4 w-full absolute top-0 bg-transparent z-20 right-0 left-0;
   }
 
   .footer {
@@ -238,4 +238,40 @@ body:has(.card[data-color="green"]:hover) {
   transform: translateY(-4px);
   border-color: rgba(59, 130, 246, 0.45);
   box-shadow: 0 20px 36px -14px rgba(37, 99, 235, 0.2);
+}
+
+/* Smooth Page Transitions */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes homeEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.page-enter {
+  animation: pageEnter 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.home-enter {
+  animation: homeEnter 0.4s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter,
+  .home-enter {
+    animation: none;
+  }
 }
