@@ -50,9 +50,8 @@ import campuscycleKineticIcon from "../assets/icons/projects/campuscycle-kinetic
 import generatorCrestIcon from "../assets/icons/projects/generator-crest.svg";
 import debuggingRadarIcon from "../assets/icons/projects/debugging-radar.svg";
 import seeMorePortalIcon from "../assets/icons/projects/see-more-portal.svg";
-import productDesktopIcon from "../assets/icons/products/product-desktop.svg";
-import productMobileIcon from "../assets/icons/products/product-mobile.svg";
-import productToolkitIcon from "../assets/icons/products/product-toolkit.svg";
+import charmDesktopX64Icon from "../assets/icons/products/charm-desktop-x64.svg";
+import charmDesktopArm64Icon from "../assets/icons/products/charm-desktop-arm64.svg";
 
 export { seeMorePortalIcon };
 
@@ -158,11 +157,32 @@ export const socialLinks = [
 
 export const projects = [
     {
-        iconUrl: struzonQaIcon,
-        theme: 'btn-back-red',
-        name: 'Struzon: Steel Structural Engineering PDF QA',
-        description: 'Industrial PDF quality-assurance platform automating structural steel drawing checks with error-marked PDF outputs. Built for clients like BZI, Lockport, and Staley Steel using Python and Computer Vision.',
-        link: 'https://github.com/STRUZON-TECHNOLOGIES-PVT-LTD',
+        iconUrl: trackxVaultIcon,
+        theme: 'btn-back-pink',
+        name: 'TrackX',
+        description: 'Personal Android expense-tracking application for managing INR transactions and analyzing spending patterns with interactive charts. Built using Flutter, Dart, Firebase Authentication, and Cloud Firestore.',
+        link: 'https://github.com/Srishanth-023/TrackX',
+    },
+    {
+        iconUrl: charmHanglyIcon,
+        theme: 'btn-back-black',
+        name: 'Charm Hangly',
+        description: 'Cross-platform application for Windows and Mobile bringing over 70 animated charms to life with real-time rope physics, multiple cord styles, multi-charm support, and custom PNGs built in C# and .NET.',
+        link: 'https://charm-hangly.vercel.app/',
+    },
+    {
+        iconUrl: quirewiseFolioIcon,
+        theme: 'btn-back-blue',
+        name: 'Quirewise',
+        description: 'Offline-first Windows PDF toolkit built with zero uploads or telemetry to merge, split, compress, OCR, sign, redact, and validate documents locally. Powered by Tauri 2, Rust, Svelte, PDFium, qpdf, and Tesseract.',
+        link: 'https://github.com/Srishanth-023/quirewise',
+    },
+    {
+        iconUrl: campuscycleKineticIcon,
+        theme: 'btn-back-yellow',
+        name: 'CampusCycle',
+        description: 'Smart campus bike-sharing platform enabling students to book and return cycles seamlessly using geofenced booths and RFID locks. Built with React Native, Expo, TypeScript, Node.js, and ESP32 hardware.',
+        link: 'https://github.com/Srishanth-023/CampusCycle',
     },
     {
         iconUrl: milkBioaiIcon,
@@ -172,6 +192,13 @@ export const projects = [
         link: 'https://github.com/Srishanth-023/Portable-Milk-Analyzer',
     },
     {
+        iconUrl: flaskMathIcon,
+        theme: 'btn-back-blue',
+        name: 'Flask Math Website',
+        description: 'Interactive web application built to perform mathematical operations and provide responsive browser-based calculation tools. Powered by Python and Flask on the backend with HTML, CSS, and JavaScript.',
+        link: 'https://mathx.onrender.com/',
+    },
+    {
         iconUrl: pinesphereErpIcon,
         theme: 'btn-back-blue',
         name: 'Pinesphere ERP / SIMP',
@@ -179,18 +206,11 @@ export const projects = [
         link: 'https://github.com/Pinesphere-Dev',
     },
     {
-        iconUrl: miraklePrismIcon,
-        theme: 'btn-back-pink',
-        name: 'Mirakle',
-        description: 'Full-stack web application built with Django and React featuring secure user authentication, login and registration flows, responsive UI/UX, and full database integration using JavaScript, MySQL, HTML, and CSS.',
-        link: 'https://github.com/joedanields/Mirakle',
-    },
-    {
-        iconUrl: charmHanglyIcon,
-        theme: 'btn-back-black',
-        name: 'Charm Hangly',
-        description: 'Cross-platform application for Windows and Mobile bringing over 70 animated charms to life with real-time rope physics, multiple cord styles, multi-charm support, and custom PNGs built in C# and .NET.',
-        link: 'https://charm-hangly.vercel.app/',
+        iconUrl: struzonQaIcon,
+        theme: 'btn-back-red',
+        name: 'Struzon: Steel Structural Engineering PDF QA',
+        description: 'Industrial PDF quality-assurance platform automating structural steel drawing checks with error-marked PDF outputs. Built for clients like BZI, Lockport, and Staley Steel using Python and Computer Vision.',
+        link: 'https://github.com/STRUZON-TECHNOLOGIES-PVT-LTD',
     },
     {
         iconUrl: faceBiometricIcon,
@@ -207,43 +227,8 @@ export const projects = [
         link: 'https://github.com/Santhosh-I/KgBites',
     },
     {
-        iconUrl: djangoQuillIcon,
-        theme: 'btn-back-green',
-        name: 'Django Blog',
-        description: 'Full-stack blogging web application supporting publishing, managing, and reading posts through a clean interface and structured relational storage. Built using Python, Django, MySQL, HTML, CSS, and JavaScript.',
-        link: 'https://github.com/Srishanth-023/myapp',
-    },
-    {
-        iconUrl: flaskMathIcon,
-        theme: 'btn-back-blue',
-        name: 'Flask Math Website',
-        description: 'Interactive web application built to perform mathematical operations and provide responsive browser-based calculation tools. Powered by Python and Flask on the backend with HTML, CSS, and JavaScript.',
-        link: 'https://mathx.onrender.com/',
-    },
-    {
-        iconUrl: trackxVaultIcon,
-        theme: 'btn-back-pink',
-        name: 'TrackX',
-        description: 'Personal Android expense-tracking application for managing INR transactions and analyzing spending patterns with interactive charts. Built using Flutter, Dart, Firebase Authentication, and Cloud Firestore.',
-        link: 'https://github.com/Srishanth-023/TrackX',
-    },
-    {
-        iconUrl: quirewiseFolioIcon,
-        theme: 'btn-back-black',
-        name: 'Quirewise',
-        description: 'Offline-first Windows PDF toolkit built with zero uploads or telemetry to merge, split, compress, OCR, sign, redact, and validate documents locally. Powered by Tauri 2, Rust, Svelte, PDFium, qpdf, and Tesseract.',
-        link: 'https://github.com/Srishanth-023/quirewise',
-    },
-    {
-        iconUrl: campuscycleKineticIcon,
-        theme: 'btn-back-yellow',
-        name: 'CampusCycle',
-        description: 'Smart campus bike-sharing platform enabling students to book and return cycles seamlessly using geofenced booths and RFID locks. Built with React Native, Expo, TypeScript, Node.js, and ESP32 hardware.',
-        link: 'https://github.com/Srishanth-023/CampusCycle',
-    },
-    {
         iconUrl: generatorCrestIcon,
-        theme: 'btn-back-red',
+        theme: 'btn-back-orange',
         name: 'Generator Portal',
         description: 'Interactive document portal streamlined for creating formatted faculty request letters and campus event approval letters with instant PDF export. Built with React, Tailwind CSS, html2canvas, and jsPDF.',
         link: 'https://github.com/Srishanth-023/Generator-Portal',
@@ -254,6 +239,20 @@ export const projects = [
         name: 'Code Debugging App',
         description: 'Interactive web platform for practicing Python debugging skills through weekly coding challenges, score tracking, and a built-in Monaco editor with an admin dashboard. Built with Django, MySQL, and JavaScript.',
         link: 'https://github.com/Srishanth-023/Code-Debugging-App',
+    },
+    {
+        iconUrl: djangoQuillIcon,
+        theme: 'btn-back-green',
+        name: 'Django Blog',
+        description: 'Full-stack blogging web application supporting publishing, managing, and reading posts through a clean interface and structured relational storage. Built using Python, Django, MySQL, HTML, CSS, and JavaScript.',
+        link: 'https://github.com/Srishanth-023/myapp',
+    },
+    {
+        iconUrl: miraklePrismIcon,
+        theme: 'btn-back-pink',
+        name: 'Mirakle',
+        description: 'Full-stack web application built with Django and React featuring secure user authentication, login and registration flows, responsive UI/UX, and full database integration using JavaScript, MySQL, HTML, and CSS.',
+        link: 'https://github.com/joedanields/Mirakle',
     }
 ];
 
@@ -269,69 +268,123 @@ export const achievements = [
 
 export const products = [
     {
-        id: "product-placeholder-1",
-        iconUrl: productDesktopIcon,
+        id: "charm-hangly-mobile",
+        iconUrl: charmHanglyIcon,
+        theme: "btn-back-black",
+        category: "Mobile",
+        platformBadge: "Android",
+        version: "v1.4.0",
+        stack: "Flutter",
+        requirements: "Android (Universal APK)",
+        name: "Charm Hangly Mobile",
+        tagline: "Overlay Charm App",
+        description: "Lives right on top of your apps, swinging naturally as you move your phone with haptic feedback, interactive physics, custom charm studio, and 70+ charms.",
+        highlights: [
+            "70+ charms with favorites, search & 9 rope styles",
+            "Custom PNG, JPG & SVG charm studio import",
+            "Background overlay with haptic physics feedback"
+        ],
+        repoUrl: "https://github.com/Srishanth-023/Charm-Hangly",
+        downloads: [
+            {
+                platform: "Android",
+                format: ".apk",
+                size: "69.7 MB",
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Mobile-release-v1.4.0.apk",
+            }
+        ]
+    },
+    {
+        id: "charm-hangly-x64",
+        iconUrl: charmDesktopX64Icon,
         theme: "btn-back-blue",
         category: "Desktop",
-        status: "In Use",
-        version: "v1.0.0",
-        isPlaceholder: true,
-        name: "Product Alpha",
-        tagline: "Desktop Suite • Placeholder",
-        description: "Placeholder slot for a production desktop product currently in active use. Replace with your final summary and build links.",
+        platformBadge: "Windows x64",
+        version: "v1.6.0",
+        stack: "WinUI 3 • .NET 9",
+        requirements: "Windows 10 / 11 (x64)",
+        name: "Charm Hangly x64",
+        tagline: "Windows Desktop Edition",
+        description: "Native WinUI 3 application for 64-bit Windows that hangs customizable multi-charm strings smoothly over your desktop workspace with low resource usage.",
         highlights: [
-            "Native desktop performance with local-first storage",
-            "Ready for Windows installer and portable ZIP releases"
+            "Real-time Verlet physics & multi-charm cords",
+            "Transparent click-through desktop overlay",
+            "Import custom PNG, JPG or SVG charms"
         ],
-        requirements: "Windows 10/11 (x64)",
-        repoUrl: "https://github.com/Srishanth-023/",
+        repoUrl: "https://github.com/Srishanth-023/Charm-Hangly",
         downloads: [
-            { platform: "Win", format: ".exe", size: "24.8 MB", url: "" },
-            { platform: "Zip", format: ".zip", size: "21.4 MB", url: "" }
+            {
+                platform: "Setup",
+                format: ".exe",
+                size: "128.4 MB",
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-x64-v1.6.0.exe",
+            },
+            {
+                platform: "Zip",
+                format: ".zip",
+                size: "121.2 MB",
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-x64-v1.6.0.zip",
+            }
         ]
     },
     {
-        id: "product-placeholder-2",
-        iconUrl: productMobileIcon,
+        id: "charm-hangly-arm64",
+        iconUrl: charmDesktopArm64Icon,
+        theme: "btn-back-pink",
+        category: "Desktop",
+        platformBadge: "Windows ARM64",
+        version: "v1.6.0",
+        stack: "WinUI 3 • .NET 9",
+        requirements: "Windows 10 / 11 (ARM64)",
+        name: "Charm Hangly ARM64",
+        tagline: "Windows ARM64 Edition",
+        description: "Native WinUI 3 ARM64 edition tuned for Snapdragon and ARM Windows PCs to dangle realistic animated charms gracefully over your screen.",
+        highlights: [
+            "Native ARM64 build for Snapdragon Windows PCs",
+            "9 rope styles with up to 3 charms per cord",
+            "Low CPU usage click-through overlay"
+        ],
+        repoUrl: "https://github.com/Srishanth-023/Charm-Hangly",
+        downloads: [
+            {
+                platform: "Setup",
+                format: ".exe",
+                size: "123.8 MB",
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-arm64-v1.6.0.exe",
+            },
+            {
+                platform: "Zip",
+                format: ".zip",
+                size: "118.2 MB",
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-arm64-v1.6.0.zip",
+            }
+        ]
+    },
+    {
+        id: "trackx-mobile",
+        iconUrl: trackxVaultIcon,
         theme: "btn-back-green",
         category: "Mobile",
-        status: "Live",
-        version: "v1.2.0",
-        isPlaceholder: true,
-        name: "Product Beta",
-        tagline: "Mobile Release • Placeholder",
-        description: "Placeholder slot for a live mobile app shipped for everyday use. Swap in your app summary and direct APK download link.",
+        platformBadge: "Android",
+        version: "v1.0.0",
+        stack: "Flutter • Firebase",
+        requirements: "Android (ARM64-v8a)",
+        name: "TrackX",
+        tagline: "Personal Expense Tracker",
+        description: "Personal Android expense tracker for managing INR spending and analyzing transactions through visual charts with offline support and cloud sync.",
         highlights: [
-            "Offline-ready mobile workflow designed for daily utility",
-            "Supports direct APK sideloading and release bundles"
+            "INR expense ledger with visual spending charts",
+            "Firebase Auth & Cloud Firestore synchronization",
+            "Production release build (com.srishanth.trackx)"
         ],
-        requirements: "Android 10+ (ARM64)",
-        repoUrl: "https://github.com/Srishanth-023/",
+        repoUrl: "https://github.com/Srishanth-023/TrackX",
         downloads: [
-            { platform: "APK", format: ".apk", size: "18.2 MB", url: "" },
-            { platform: "AAB", format: ".aab", size: "16.5 MB", url: "" }
-        ]
-    },
-    {
-        id: "product-placeholder-3",
-        iconUrl: productToolkitIcon,
-        theme: "btn-back-pink",
-        category: "Developer",
-        status: "Active",
-        version: "v0.9.4",
-        isPlaceholder: true,
-        name: "Product Gamma",
-        tagline: "CLI Toolkit • Placeholder",
-        description: "Placeholder slot for a developer utility or CLI tool actively used in production. Replace with binary links later.",
-        highlights: [
-            "Lightweight zero-config binary built for fast automation",
-            "Packaged for Windows and Linux desktop environments"
-        ],
-        requirements: "Win / Linux (x64)",
-        repoUrl: "https://github.com/Srishanth-023/",
-        downloads: [
-            { platform: "MSI", format: ".msi", size: "12.6 MB", url: "" },
-            { platform: "Linux", format: ".AppImage", size: "14.1 MB", url: "" }
+            {
+                platform: "Android",
+                format: ".apk",
+                size: "21.3 MB",
+                url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/TrackX-v1.0.0.apk",
+            }
         ]
     }
 ];

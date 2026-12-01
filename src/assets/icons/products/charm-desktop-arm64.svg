@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="ch-arm-chip" x1="12" y1="12" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7E22CE" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="ch-arm-gem" x1="20" y1="22" x2="28" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="11" y="11" width="26" height="26" rx="5" fill="url(#ch-arm-chip)" stroke="#3B0764" stroke-width="2"/>
+  <path d="M18 6V11M24 6V11M30 6V11M18 37V42M24 37V42M30 37V42M6 18H11M6 24H11M6 30H11M37 18H42M37 24H42M37 30H42" stroke="#581C87" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24 11V19.5" stroke="#3B0764" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M24 19.5L29 25.5L24 31.5L19 25.5L24 19.5Z" fill="url(#ch-arm-gem)" stroke="#3B0764" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

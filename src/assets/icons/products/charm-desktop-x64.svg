@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="ch-x64-win" x1="8" y1="9" x2="40" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="ch-x64-gem" x1="20" y1="20" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="9" width="34" height="24" rx="4.5" fill="url(#ch-x64-win)" stroke="#0F172A" stroke-width="2"/>
+  <path d="M12 12.5C19 16.5 29 16.5 36 12.5" stroke="#0F172A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24 15.5V20" stroke="#0F172A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24 20L29 25L24 30L19 25L24 20Z" fill="url(#ch-x64-gem)" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18.5 38.5H29.5M24 33V38.5" stroke="#0F172A" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

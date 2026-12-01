@@ -52,52 +52,40 @@ const ProductCard = ({ product }) => {
   };
 
   const triggerDownload = () => {
-    if (downloadState !== "idle") return;
+    if (downloadState !== "idle" || !selectedBuild?.url) return;
 
     timersRef.current.forEach(clearTimeout);
     timersRef.current = [];
 
-    if (selectedBuild?.url) {
-      setDownloadState("preparing");
-      const link = document.createElement("a");
-      link.href = selectedBuild.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.download = "";
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-
-      timersRef.current.push(
-        setTimeout(() => setDownloadState("ready"), 450),
-        setTimeout(() => setDownloadState("idle"), 2400)
-      );
-      return;
-    }
-
     setDownloadState("preparing");
+    const link = document.createElement("a");
+    link.href = selectedBuild.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.download = "";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
     timersRef.current.push(
-      setTimeout(() => setDownloadState("placeholder"), 500),
+      setTimeout(() => setDownloadState("ready"), 450),
       setTimeout(() => setDownloadState("idle"), 2400)
     );
   };
 
   const getDownloadLabel = () => {
-    if (downloadState === "preparing") return "Loading...";
+    if (downloadState === "preparing") return "Starting...";
     if (downloadState === "ready") return "Started!";
-    if (downloadState === "placeholder") return "Link Soon";
     return `Get ${selectedBuild.format}`;
   };
 
   return (
-    <article className='product-card w-full sm:w-[340px] flex flex-col justify-between overflow-hidden'>
+    <article className='product-card w-full flex flex-col justify-between overflow-hidden'>
       <div>
-        <div className={`bg-gradient-to-r ${headerTint} px-5 py-3 flex items-center justify-between border-b border-slate-100`}>
-          <span className='inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600'>
-            <span className='w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse' />
-            <span>{product.status}</span>
-            <span className='text-slate-300'>•</span>
-            <span className='text-slate-500'>{product.version}</span>
+        <div className={`bg-gradient-to-r ${headerTint} px-5 py-2.5 flex items-center justify-between gap-2 border-b border-slate-100`}>
+          <span className='inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 truncate'>
+            <span className='w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse shrink-0' />
+            <span>{product.version}</span>
             <span className='text-slate-300'>•</span>
             <span className='text-blue-600'>{selectedBuild.size}</span>
           </span>
@@ -105,13 +93,13 @@ const ProductCard = ({ product }) => {
           <button
             type='button'
             onClick={() => setShowSpecs((prev) => !prev)}
-            className='text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-0.5 rounded-full bg-white/90 border border-slate-200 transition-colors cursor-pointer'
+            className='shrink-0 text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-0.5 rounded-full bg-white/90 border border-slate-200 transition-colors cursor-pointer'
           >
             {showSpecs ? "Overview" : "Specs"}
           </button>
         </div>
 
-        <div className='p-5 pb-3'>
+        <div className='p-5 pb-3.5'>
           <div className='flex items-center gap-3.5'>
             <div className='block-container w-11 h-11 shrink-0'>
               <div className={`btn-back rounded-xl ${product.theme}`} />
@@ -140,44 +128,65 @@ const ProductCard = ({ product }) => {
                   <span>{item}</span>
                 </div>
               ))}
-              <p className='pt-1 font-medium text-slate-700'>
-                Req: {product.requirements}
-              </p>
+              <div className='pt-1.5 flex flex-wrap gap-1.5'>
+                <span className='px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-medium'>
+                  {product.stack}
+                </span>
+                <span className='px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 font-medium'>
+                  {product.requirements}
+                </span>
+              </div>
             </div>
           ) : (
-            <p className='mt-3 text-sm leading-relaxed text-slate-500'>
-              {product.description}
-            </p>
+            <>
+              <p className='mt-3 text-sm leading-relaxed text-slate-500'>
+                {product.description}
+              </p>
+              <div className='mt-3 flex flex-wrap items-center gap-1.5 text-[11px] font-medium'>
+                <span className='px-2 py-0.5 rounded-md bg-slate-100 text-slate-600'>
+                  {product.stack}
+                </span>
+                <span className='px-2 py-0.5 rounded-md bg-blue-50/80 text-blue-600'>
+                  {product.requirements}
+                </span>
+              </div>
+            </>
           )}
         </div>
       </div>
 
       <div className='px-5 pb-5 pt-3 flex items-center justify-between gap-2 border-t border-slate-100'>
-        <div className='flex items-center gap-1 bg-slate-100 p-1 rounded-xl'>
-          {product.downloads.map((build, idx) => {
-            const active = idx === selectedBuildIdx;
-            return (
-              <button
-                key={`${product.id}-${build.platform}`}
-                type='button'
-                onClick={() => selectBuild(idx)}
-                aria-pressed={active}
-                className={`px-2 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
-                  active ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-700"
-                }`}
-              >
-                {build.platform}
-              </button>
-            );
-          })}
-        </div>
+        {product.downloads.length > 1 ? (
+          <div className='flex items-center gap-1 bg-slate-100 p-1 rounded-xl'>
+            {product.downloads.map((build, idx) => {
+              const active = idx === selectedBuildIdx;
+              return (
+                <button
+                  key={`${product.id}-${build.platform}`}
+                  type='button'
+                  onClick={() => selectBuild(idx)}
+                  aria-pressed={active}
+                  className={`px-2 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
+                    active ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-700"
+                  }`}
+                >
+                  {build.platform}
+                </button>
+              );
+            })}
+          </div>
+        ) : (
+          <span className='px-2.5 py-1 rounded-xl bg-slate-100 text-[11px] font-semibold text-slate-600'>
+            {selectedBuild.platform}
+          </span>
+        )}
 
         <div className='flex items-center gap-2'>
           <button
             type='button'
             onClick={triggerDownload}
-            className='inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#00c6ff] to-[#0072ff] text-white font-poppins font-semibold text-xs py-2 px-3.5 shadow-sm hover:brightness-105 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap'
-            title={`Download ${selectedBuild.platform} (${selectedBuild.size})`}
+            className='inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#00c6ff] to-[#0072ff] text-white font-poppins font-semibold text-xs py-2 px-3 shadow-sm hover:brightness-105 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap'
+            title={`Download ${product.name} (${selectedBuild.size})`}
           >
             {downloadState === "idle" && <DownloadIcon />}
             <span>{getDownloadLabel()}</span>
@@ -213,39 +222,41 @@ const Products = () => {
 
   return (
     <section className='max-container'>
-      <h1 className='head-text'>
-        My{" "}
-        <span className='blue-gradient_text drop-shadow font-semibold'>
-          Products
-        </span>
-      </h1>
+      <div className='flex flex-col md:flex-row md:items-center justify-between gap-4'>
+        <h1 className='head-text'>
+          My{" "}
+          <span className='blue-gradient_text drop-shadow font-semibold'>
+            Products
+          </span>
+        </h1>
 
-      <p className='text-slate-500 mt-2 leading-relaxed max-w-3xl'>
-        Stuff I&apos;ve built that&apos;s actively in use and ready to download. Pick your platform build on any card to grab a release, or toggle Specs to preview what&apos;s inside.
-      </p>
-
-      <div className='mt-8 flex flex-wrap items-center gap-3'>
-        {categories.map((category) => {
-          const isActive = activeCategory === category;
-          return (
-            <button
-              key={category}
-              type='button'
-              onClick={() => setActiveCategory(category)}
-              aria-pressed={isActive}
-              className={`px-4 py-1.5 rounded-full text-sm font-poppins font-medium transition-all cursor-pointer border ${
-                isActive
-                  ? "bg-gradient-to-r from-[#00c6ff] to-[#0072ff] text-white border-transparent shadow-sm"
-                  : "bg-white/90 text-slate-600 border-slate-200 hover:border-blue-400 hover:text-blue-600"
-              }`}
-            >
-              {category}
-            </button>
-          );
-        })}
+        <div className='flex flex-wrap items-center gap-2.5'>
+          {categories.map((category) => {
+            const isActive = activeCategory === category;
+            return (
+              <button
+                key={category}
+                type='button'
+                onClick={() => setActiveCategory(category)}
+                aria-pressed={isActive}
+                className={`px-4 py-1.5 rounded-full text-sm font-poppins font-medium transition-all cursor-pointer border ${
+                  isActive
+                    ? "bg-gradient-to-r from-[#00c6ff] to-[#0072ff] text-white border-transparent shadow-sm"
+                    : "bg-white/90 text-slate-600 border-slate-200 hover:border-blue-400 hover:text-blue-600"
+                }`}
+              >
+                {category}
+              </button>
+            );
+          })}
+        </div>
       </div>
 
-      <div className='flex flex-wrap gap-8 my-14'>
+      <p className='text-slate-500 mt-3 leading-relaxed'>
+        Ready-to-use applications I&apos;ve built and shipped for Windows and Android. Choose a build below to download the installer or Android package directly, or open Specs to view technical highlights.
+      </p>
+
+      <div className='grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 my-12'>
         {visibleProducts.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
