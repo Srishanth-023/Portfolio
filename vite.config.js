@@ -1,9 +1,13 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+const isCloudflare = Boolean(
+  process.env.WORKERS_CI || process.env.CF_PAGES || process.env.VITE_BASE === '/'
+)
+
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/Portfolio/',
+  base: isCloudflare ? '/' : '/Portfolio/',
   plugins: [react()],
   assetsInclude: ['**/*.glb'],
   build: {
