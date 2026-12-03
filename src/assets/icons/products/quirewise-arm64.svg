@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="qw-arm-bg" x1="11" y1="11" x2="37" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="qw-arm-gem" x1="19" y1="18" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="11" y="11" width="26" height="26" rx="4.5" fill="url(#qw-arm-bg)" stroke="#0F172A" stroke-width="2"/>
+  <path d="M18 6V11M24 6V11M30 6V11M18 37V42M24 37V42M30 37V42M6 18H11M6 24H11M6 30H11M37 18H42M37 24H42M37 30H42" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24 18L29.5 24L24 30L18.5 24L24 18Z" fill="url(#qw-arm-gem)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24 21.4L26.2 24L24 26.6L21.8 24L24 21.4Z" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>

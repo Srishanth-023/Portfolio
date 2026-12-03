@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="qw-mob-bg" x1="14" y1="7" x2="34" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="qw-mob-gem" x1="19" y1="19" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="13.5" y="6.5" width="21" height="35" rx="4.5" fill="url(#qw-mob-bg)" stroke="#0F172A" stroke-width="2"/>
+  <path d="M21 10.5H27" stroke="#0F172A" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M24 18.5L29.5 24.5L24 30.5L18.5 24.5L24 18.5Z" fill="url(#qw-mob-gem)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24 21.8L26.2 24.5L24 27.2L21.8 24.5L24 21.8Z" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M21 36.5H27" stroke="#0F172A" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

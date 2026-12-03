@@ -52,6 +52,8 @@ import debuggingRadarIcon from "../assets/icons/projects/debugging-radar.svg";
 import seeMorePortalIcon from "../assets/icons/projects/see-more-portal.svg";
 import charmDesktopX64Icon from "../assets/icons/products/charm-desktop-x64.svg";
 import charmDesktopArm64Icon from "../assets/icons/products/charm-desktop-arm64.svg";
+import quirewiseMobileIcon from "../assets/icons/products/quirewise-mobile.svg";
+import quirewiseArm64Icon from "../assets/icons/products/quirewise-arm64.svg";
 
 export { seeMorePortalIcon };
 
@@ -384,6 +386,87 @@ export const products = [
                 format: ".apk",
                 size: "21.3 MB",
                 url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/TrackX-v1.0.0.apk",
+            }
+        ]
+    },
+    {
+        id: "quirewise-mobile",
+        iconUrl: quirewiseMobileIcon,
+        theme: "btn-back-red",
+        category: "Mobile",
+        platformBadge: "Android",
+        version: "v1.0.0",
+        stack: "Flutter",
+        requirements: "Android (ARM64-v8a)",
+        name: "Quirewise Mobile",
+        tagline: "Offline PDF Toolkit",
+        description: "Offline-first Android PDF toolkit built with zero uploads or telemetry to inspect, process, and manage documents locally on mobile.",
+        highlights: [
+            "100% offline processing with zero uploads",
+            "Built for Android ARM64 mobile devices",
+            "Release APK package (v1.0.0)"
+        ],
+        repoUrl: "https://github.com/Srishanth-023/quirewise",
+        downloads: [
+            {
+                platform: "Android",
+                format: ".apk",
+                size: "67.1 MB",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Mobile-1.0.0-android-arm64.apk",
+            }
+        ]
+    },
+    {
+        id: "quirewise-x64",
+        iconUrl: quirewiseFolioIcon,
+        theme: "btn-back-black",
+        category: "Desktop",
+        platformBadge: "Windows x64",
+        version: "v1.0.0",
+        stack: "Tauri 2 • Rust • Svelte",
+        requirements: "Windows 10 / 11 (x64)",
+        name: "Quirewise x64",
+        tagline: "Windows Desktop PDF Suite",
+        description: "Offline-first 64-bit Windows PDF toolkit to merge, split, compress, OCR, sign, redact, and validate PDFs locally using PDFium, qpdf, and Tesseract.",
+        highlights: [
+            "Merge, split, compress, OCR, sign & redact",
+            "Powered by PDFium, qpdf & Tesseract locally",
+            "Zero cloud uploads and zero telemetry"
+        ],
+        repoUrl: "https://github.com/Srishanth-023/quirewise",
+        downloads: [
+            {
+                platform: "MSI",
+                format: ".msi",
+                size: "20.6 MB",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-x64.msi",
+            }
+        ]
+    },
+    {
+        id: "quirewise-arm64",
+        iconUrl: quirewiseArm64Icon,
+        theme: "btn-back-yellow",
+        category: "Desktop",
+        platformBadge: "Windows ARM64",
+        version: "v1.0.0",
+        stack: "Tauri 2 • Rust • Svelte",
+        requirements: "Windows 10 / 11 (ARM64)",
+        name: "Quirewise ARM64",
+        tagline: "Windows ARM64 PDF Suite",
+        description: "Offline-first Windows ARM64 PDF toolkit for Snapdragon PCs to edit, convert, OCR, compare, and validate PDFs locally with zero telemetry.",
+        highlights: [
+            "Native Windows ARM64 MSI installer",
+            "Local PDFium, qpdf & Tesseract engines",
+            "Zero uploads or cloud dependencies"
+        ],
+        repoUrl: "https://github.com/Srishanth-023/quirewise",
+        downloads: [
+            {
+                platform: "MSI",
+                format: ".msi",
+                size: "20.1 MB",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-arm64.msi",
             }
         ]
     }
