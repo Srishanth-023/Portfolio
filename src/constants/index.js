@@ -275,7 +275,7 @@ export const products = [
         theme: "btn-back-black",
         category: "Mobile",
         platformBadge: "Android",
-        version: "v1.4.0",
+        version: "v1.5.0",
         stack: "Flutter",
         requirements: "Android (Universal APK)",
         name: "Charm Hangly Mobile",
@@ -292,7 +292,8 @@ export const products = [
                 platform: "Android",
                 format: ".apk",
                 size: "69.7 MB",
-                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Mobile-release-v1.4.0.apk",
+                assetPattern: /^CharmHangly-Mobile-release-.*\.apk$/i,
+                url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.5.0_Mobile/CharmHangly-Mobile-release-v1.5.0.apk",
             }
         ]
     },
@@ -319,12 +320,14 @@ export const products = [
                 platform: "Setup",
                 format: ".exe",
                 size: "128.4 MB",
+                assetPattern: /^CharmHangly-Setup-x64-.*\.exe$/i,
                 url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-x64-v1.6.0.exe",
             },
             {
                 platform: "Zip",
                 format: ".zip",
                 size: "121.2 MB",
+                assetPattern: /^CharmHangly-Portable-x64-.*\.zip$/i,
                 url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-x64-v1.6.0.zip",
             }
         ]
@@ -352,12 +355,14 @@ export const products = [
                 platform: "Setup",
                 format: ".exe",
                 size: "123.8 MB",
+                assetPattern: /^CharmHangly-Setup-arm64-.*\.exe$/i,
                 url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-arm64-v1.6.0.exe",
             },
             {
                 platform: "Zip",
                 format: ".zip",
                 size: "118.2 MB",
+                assetPattern: /^CharmHangly-Portable-arm64-.*\.zip$/i,
                 url: "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-arm64-v1.6.0.zip",
             }
         ]
@@ -368,7 +373,7 @@ export const products = [
         theme: "btn-back-green",
         category: "Mobile",
         platformBadge: "Android",
-        version: "v1.0.0",
+        version: "v1.0.3",
         stack: "Flutter • Firebase",
         requirements: "Android (ARM64-v8a)",
         name: "TrackX",
@@ -384,8 +389,9 @@ export const products = [
             {
                 platform: "Android",
                 format: ".apk",
-                size: "21.3 MB",
-                url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/TrackX-v1.0.0.apk",
+                size: "22.6 MB",
+                assetPattern: /^TrackX-.*\.apk$/i,
+                url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.3/TrackX-v1.0.3.apk",
             }
         ]
     },
@@ -404,7 +410,7 @@ export const products = [
         highlights: [
             "100% offline processing with zero uploads",
             "Built for Android ARM64 mobile devices",
-            "Release APK package (v1.0.0)"
+            "Release Android ARM64 APK package"
         ],
         repoUrl: "https://github.com/Srishanth-023/quirewise",
         downloads: [
@@ -412,6 +418,7 @@ export const products = [
                 platform: "Android",
                 format: ".apk",
                 size: "67.1 MB",
+                assetPattern: /^Quirewise-Mobile-.*-android-arm64\.apk$/i,
                 url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Mobile-1.0.0-android-arm64.apk",
             }
         ]
@@ -439,6 +446,7 @@ export const products = [
                 platform: "MSI",
                 format: ".msi",
                 size: "20.6 MB",
+                assetPattern: /^Quirewise-Desktop-.*-windows-x64\.msi$/i,
                 url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-x64.msi",
             }
         ]
@@ -466,6 +474,7 @@ export const products = [
                 platform: "MSI",
                 format: ".msi",
                 size: "20.1 MB",
+                assetPattern: /^Quirewise-Desktop-.*-windows-arm64\.msi$/i,
                 url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-arm64.msi",
             }
         ]

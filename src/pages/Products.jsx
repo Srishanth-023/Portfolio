@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { CTA } from "../components";
 import { products } from "../constants";
 import { arrow } from "../assets/icons";
+import { useLatestReleases } from "../hooks/useLatestReleases";
 
 const THEME_HEADER_TINTS = {
   "btn-back-blue": "from-sky-100/75 via-blue-50/55 to-transparent",
@@ -208,17 +209,18 @@ const ProductCard = ({ product }) => {
 };
 
 const Products = () => {
+  const liveProducts = useLatestReleases(products);
   const [activeCategory, setActiveCategory] = useState("All");
 
   const categories = useMemo(
-    () => ["All", ...new Set(products.map((item) => item.category))],
-    []
+    () => ["All", ...new Set(liveProducts.map((item) => item.category))],
+    [liveProducts]
   );
 
   const visibleProducts = useMemo(() => {
-    if (activeCategory === "All") return products;
-    return products.filter((item) => item.category === activeCategory);
-  }, [activeCategory]);
+    if (activeCategory === "All") return liveProducts;
+    return liveProducts.filter((item) => item.category === activeCategory);
+  }, [activeCategory, liveProducts]);
 
   return (
     <section className='max-container'>
