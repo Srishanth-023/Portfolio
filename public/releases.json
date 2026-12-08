@@ -1,0 +1,353 @@
+{
+  "generatedAt": "2026-12-08T11:31:31.119Z",
+  "repos": {
+    "Srishanth-023/quirewise": [
+      {
+        "tag_name": "Mobile_v1.1.0_&_Desktop_v1.1.0",
+        "published_at": "2026-12-08T11:22:01Z",
+        "assets": [
+          {
+            "name": "Quirewise-Desktop-1.1.0-windows-arm64.msi",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Desktop-1.1.0-windows-arm64.msi",
+            "size": 0,
+            "sizeLabel": "20.1 MB"
+          },
+          {
+            "name": "Quirewise-Desktop-1.1.0-windows-x64.msi",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Desktop-1.1.0-windows-x64.msi",
+            "size": 0,
+            "sizeLabel": "29.5 MB"
+          },
+          {
+            "name": "Quirewise-Mobile-1.1.0-android-arm64.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Mobile-1.1.0-android-arm64.apk",
+            "size": 0,
+            "sizeLabel": "90.5 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "Mobile_v1.0.0_&_Desktop_v1.0.0",
+        "published_at": "2026-12-03T11:37:49Z",
+        "assets": [
+          {
+            "name": "Quirewise-Desktop-1.0.0-windows-arm64.msi",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-arm64.msi",
+            "size": 0,
+            "sizeLabel": "20.1 MB"
+          },
+          {
+            "name": "Quirewise-Desktop-1.0.0-windows-x64.msi",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-x64.msi",
+            "size": 0,
+            "sizeLabel": "20.6 MB"
+          },
+          {
+            "name": "Quirewise-Mobile-1.0.0-android-arm64.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Mobile-1.0.0-android-arm64.apk",
+            "size": 0,
+            "sizeLabel": "67.1 MB"
+          }
+        ]
+      }
+    ],
+    "Srishanth-023/Charm-Hangly": [
+      {
+        "tag_name": "v1.5.0_Mobile",
+        "published_at": "2026-12-07T13:06:22Z",
+        "assets": [
+          {
+            "name": "CharmHangly-Mobile-debug-v1.5.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.5.0_Mobile/CharmHangly-Mobile-debug-v1.5.0.apk",
+            "size": 0,
+            "sizeLabel": "127 MB"
+          },
+          {
+            "name": "CharmHangly-Mobile-release-v1.5.0.aab",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.5.0_Mobile/CharmHangly-Mobile-release-v1.5.0.aab",
+            "size": 0,
+            "sizeLabel": "68.7 MB"
+          },
+          {
+            "name": "CharmHangly-Mobile-release-v1.5.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.5.0_Mobile/CharmHangly-Mobile-release-v1.5.0.apk",
+            "size": 0,
+            "sizeLabel": "69.7 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "Polished-Update",
+        "published_at": "2026-09-30T06:46:21Z",
+        "assets": [
+          {
+            "name": "CharmHangly-Mobile-release-v1.4.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Mobile-release-v1.4.0.apk",
+            "size": 0,
+            "sizeLabel": "69.7 MB"
+          },
+          {
+            "name": "CharmHangly-Portable-arm64-v1.6.0.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-arm64-v1.6.0.zip",
+            "size": 0,
+            "sizeLabel": "118 MB"
+          },
+          {
+            "name": "CharmHangly-Portable-x64-v1.6.0.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Portable-x64-v1.6.0.zip",
+            "size": 0,
+            "sizeLabel": "121 MB"
+          },
+          {
+            "name": "CharmHangly-Setup-arm64-v1.6.0.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-arm64-v1.6.0.exe",
+            "size": 0,
+            "sizeLabel": "124 MB"
+          },
+          {
+            "name": "CharmHangly-Setup-x64-v1.6.0.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/Polished-Update/CharmHangly-Setup-x64-v1.6.0.exe",
+            "size": 0,
+            "sizeLabel": "128 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.1.0(Mobile)",
+        "published_at": "2026-09-25T13:43:47Z",
+        "assets": [
+          {
+            "name": "CharmHangly-Mobile-release-v1.1.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Mobile)/CharmHangly-Mobile-release-v1.1.0.apk",
+            "size": 0,
+            "sizeLabel": "69.5 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.1.0(Desktop)_v1.0.0(Mobile)",
+        "published_at": "2026-09-25T10:49:12Z",
+        "assets": [
+          {
+            "name": "CharmHangly-Mobile-release-v1.0.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Desktop)_v1.0.0(Mobile)/CharmHangly-Mobile-release-v1.0.0.apk",
+            "size": 0,
+            "sizeLabel": "67.3 MB"
+          },
+          {
+            "name": "CharmHangly-Portable-arm64-v1.1.0.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Desktop)_v1.0.0(Mobile)/CharmHangly-Portable-arm64-v1.1.0.zip",
+            "size": 0,
+            "sizeLabel": "118 MB"
+          },
+          {
+            "name": "CharmHangly-Portable-x64-v1.1.0.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Desktop)_v1.0.0(Mobile)/CharmHangly-Portable-x64-v1.1.0.zip",
+            "size": 0,
+            "sizeLabel": "121 MB"
+          },
+          {
+            "name": "CharmHangly-Setup-arm64-v1.1.0.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Desktop)_v1.0.0(Mobile)/CharmHangly-Setup-arm64-v1.1.0.exe",
+            "size": 0,
+            "sizeLabel": "124 MB"
+          },
+          {
+            "name": "CharmHangly-Setup-x64-v1.1.0.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.1.0(Desktop)_v1.0.0(Mobile)/CharmHangly-Setup-x64-v1.1.0.exe",
+            "size": 0,
+            "sizeLabel": "128 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.0.0",
+        "published_at": "2026-09-23T09:45:37Z",
+        "assets": [
+          {
+            "name": "Hangly-Portable-arm64.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.0.0/Hangly-Portable-arm64.zip",
+            "size": 0,
+            "sizeLabel": "118 MB"
+          },
+          {
+            "name": "Hangly-Portable-x64.zip",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.0.0/Hangly-Portable-x64.zip",
+            "size": 0,
+            "sizeLabel": "121 MB"
+          },
+          {
+            "name": "Hangly-Setup-arm64.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.0.0/Hangly-Setup-arm64.exe",
+            "size": 0,
+            "sizeLabel": "124 MB"
+          },
+          {
+            "name": "Hangly-Setup-x64.exe",
+            "browser_download_url": "https://github.com/Srishanth-023/Charm-Hangly/releases/download/v1.0.0/Hangly-Setup-x64.exe",
+            "size": 0,
+            "sizeLabel": "128 MB"
+          }
+        ]
+      }
+    ],
+    "Srishanth-023/TrackX": [
+      {
+        "tag_name": "v1.0.6",
+        "published_at": "2026-12-08T04:54:41Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.6/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "trackx-update.json",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.6/trackx-update.json",
+            "size": 0,
+            "sizeLabel": "625 Bytes"
+          },
+          {
+            "name": "TrackX-v1.0.6.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.6/TrackX-v1.0.6.apk",
+            "size": 0,
+            "sizeLabel": "22.6 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.0.1",
+        "published_at": "2026-12-02T10:23:45Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.1/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "trackx-update.json",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.1/trackx-update.json",
+            "size": 0,
+            "sizeLabel": "625 Bytes"
+          },
+          {
+            "name": "TrackX-v1.0.1.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.1/TrackX-v1.0.1.apk",
+            "size": 0,
+            "sizeLabel": "21.5 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v1.0.0",
+        "published_at": "2026-11-30T16:33:06Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "trackx-update.json",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/trackx-update.json",
+            "size": 0,
+            "sizeLabel": "625 Bytes"
+          },
+          {
+            "name": "TrackX-v1.0.0.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.0/TrackX-v1.0.0.apk",
+            "size": 0,
+            "sizeLabel": "21.3 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.4",
+        "published_at": "2026-11-30T15:47:37Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.4/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "trackx-update.json",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.4/trackx-update.json",
+            "size": 0,
+            "sizeLabel": "624 Bytes"
+          },
+          {
+            "name": "TrackX-v0.1.4.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.4/TrackX-v0.1.4.apk",
+            "size": 0,
+            "sizeLabel": "21.3 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.3",
+        "published_at": "2026-11-30T14:23:21Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.3/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "trackx-update.json",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.3/trackx-update.json",
+            "size": 0,
+            "sizeLabel": "624 Bytes"
+          },
+          {
+            "name": "TrackX-v0.1.3.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.3/TrackX-v0.1.3.apk",
+            "size": 0,
+            "sizeLabel": "21.3 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.2",
+        "published_at": "2026-11-30T13:36:00Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.2/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "TrackX-v0.1.2.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.2/TrackX-v0.1.2.apk",
+            "size": 0,
+            "sizeLabel": "21.3 MB"
+          }
+        ]
+      },
+      {
+        "tag_name": "v0.1.1",
+        "published_at": "2026-11-30T13:36:29Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.1/SHA256SUMS.txt",
+            "size": 0,
+            "sizeLabel": "84 Bytes"
+          },
+          {
+            "name": "TrackX-v0.1.1.apk",
+            "browser_download_url": "https://github.com/Srishanth-023/TrackX/releases/download/v0.1.1/TrackX-v0.1.1.apk",
+            "size": 0,
+            "sizeLabel": "20.9 MB"
+          }
+        ]
+      }
+    ]
+  }
+}

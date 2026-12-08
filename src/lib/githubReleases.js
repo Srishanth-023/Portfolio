@@ -1,5 +1,7 @@
 const CACHE_KEY = "portfolio_github_releases_v1";
 const CACHE_TTL_MS = 10 * 60 * 1000;
+const RATE_LIMIT_KEY = "portfolio_github_rate_limited_until";
+const RATE_LIMIT_TTL_MS = 30 * 60 * 1000;
 
 export const extractRepoSlug = (repoUrl) => {
   if (!repoUrl) return null;
@@ -35,7 +37,7 @@ const findLatestAssetMatch = (releases, matcher) => {
     if (asset) {
       return {
         url: asset.browser_download_url,
-        size: formatFileSize(asset.size),
+        size: formatFileSize(asset.size) || asset.sizeLabel || null,
         version: extractVersion(asset.name, release.tag_name),
       };
     }
@@ -99,6 +101,44 @@ const writeCache = (data) => {
   }
 };
 
+const isRateLimited = () => {
+  try {
+    const until = Number(sessionStorage.getItem(RATE_LIMIT_KEY) || 0);
+    return Number.isFinite(until) && until > Date.now();
+  } catch {
+    return false;
+  }
+};
+
+const markRateLimited = () => {
+  try {
+    sessionStorage.setItem(
+      RATE_LIMIT_KEY,
+      String(Date.now() + RATE_LIMIT_TTL_MS)
+    );
+  } catch {
+    // Ignore storage quota or private browsing failures.
+  }
+};
+
+const fetchSnapshotReleases = async (signal) => {
+  try {
+    const baseUrl =
+      typeof import.meta !== "undefined" && import.meta.env?.BASE_URL
+        ? import.meta.env.BASE_URL
+        : "/";
+    const res = await fetch(`${baseUrl}releases.json`, {
+      signal,
+      cache: "no-cache",
+    });
+    if (!res.ok) return {};
+    const json = await res.json();
+    return json && typeof json === "object" && json.repos ? json.repos : {};
+  } catch {
+    return {};
+  }
+};
+
 export const fetchReleasesForProducts = async (baseProducts, signal) => {
   const cached = readCache();
   if (cached) {
@@ -109,28 +149,46 @@ export const fetchReleasesForProducts = async (baseProducts, signal) => {
     ...new Set(baseProducts.map((p) => extractRepoSlug(p.repoUrl)).filter(Boolean)),
   ];
 
-  const entries = await Promise.all(
-    slugs.map(async (slug) => {
-      try {
-        const res = await fetch(
-          `https://api.github.com/repos/${slug}/releases?per_page=10`,
-          {
-            signal,
-            headers: { Accept: "application/vnd.github+json" },
+  const snapshotPromise = fetchSnapshotReleases(signal);
+
+  const liveEntriesPromise = isRateLimited()
+    ? Promise.resolve([])
+    : Promise.all(
+        slugs.map(async (slug) => {
+          try {
+            const res = await fetch(
+              `https://api.github.com/repos/${slug}/releases?per_page=10`,
+              {
+                signal,
+                headers: { Accept: "application/vnd.github+json" },
+              }
+            );
+            if (res.status === 403 || res.status === 429) {
+              markRateLimited();
+              return [slug, null];
+            }
+            if (!res.ok) return [slug, null];
+            const json = await res.json();
+            return [slug, Array.isArray(json) ? json : null];
+          } catch {
+            return [slug, null];
           }
-        );
-        if (!res.ok) return [slug, null];
-        const json = await res.json();
-        return [slug, Array.isArray(json) ? json : null];
-      } catch {
-        return [slug, null];
-      }
-    })
+        })
+      );
+
+  const [snapshotRepos, liveEntries] = await Promise.all([
+    snapshotPromise,
+    liveEntriesPromise,
+  ]);
+
+  const liveRepos = Object.fromEntries(
+    liveEntries.filter(([, releases]) => Boolean(releases))
   );
 
-  const releasesByRepo = Object.fromEntries(
-    entries.filter(([, releases]) => Boolean(releases))
-  );
+  const releasesByRepo = {
+    ...snapshotRepos,
+    ...liveRepos,
+  };
 
   if (Object.keys(releasesByRepo).length > 0) {
     writeCache(releasesByRepo);

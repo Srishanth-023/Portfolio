@@ -373,7 +373,7 @@ export const products = [
         theme: "btn-back-green",
         category: "Mobile",
         platformBadge: "Android",
-        version: "v1.0.3",
+        version: "v1.0.6",
         stack: "Flutter • Firebase",
         requirements: "Android (ARM64-v8a)",
         name: "TrackX",
@@ -391,7 +391,7 @@ export const products = [
                 format: ".apk",
                 size: "22.6 MB",
                 assetPattern: /^TrackX-.*\.apk$/i,
-                url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.3/TrackX-v1.0.3.apk",
+                url: "https://github.com/Srishanth-023/TrackX/releases/download/v1.0.6/TrackX-v1.0.6.apk",
             }
         ]
     },
@@ -401,7 +401,7 @@ export const products = [
         theme: "btn-back-red",
         category: "Mobile",
         platformBadge: "Android",
-        version: "v1.0.0",
+        version: "v1.1.0",
         stack: "Flutter",
         requirements: "Android (ARM64-v8a)",
         name: "Quirewise Mobile",
@@ -417,9 +417,9 @@ export const products = [
             {
                 platform: "Android",
                 format: ".apk",
-                size: "67.1 MB",
+                size: "90.5 MB",
                 assetPattern: /^Quirewise-Mobile-.*-android-arm64\.apk$/i,
-                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Mobile-1.0.0-android-arm64.apk",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Mobile-1.1.0-android-arm64.apk",
             }
         ]
     },
@@ -429,7 +429,7 @@ export const products = [
         theme: "btn-back-black",
         category: "Desktop",
         platformBadge: "Windows x64",
-        version: "v1.0.0",
+        version: "v1.1.0",
         stack: "Tauri 2 • Rust • Svelte",
         requirements: "Windows 10 / 11 (x64)",
         name: "Quirewise x64",
@@ -445,9 +445,9 @@ export const products = [
             {
                 platform: "MSI",
                 format: ".msi",
-                size: "20.6 MB",
+                size: "29.5 MB",
                 assetPattern: /^Quirewise-Desktop-.*-windows-x64\.msi$/i,
-                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-x64.msi",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Desktop-1.1.0-windows-x64.msi",
             }
         ]
     },
@@ -457,7 +457,7 @@ export const products = [
         theme: "btn-back-yellow",
         category: "Desktop",
         platformBadge: "Windows ARM64",
-        version: "v1.0.0",
+        version: "v1.1.0",
         stack: "Tauri 2 • Rust • Svelte",
         requirements: "Windows 10 / 11 (ARM64)",
         name: "Quirewise ARM64",
@@ -475,7 +475,7 @@ export const products = [
                 format: ".msi",
                 size: "20.1 MB",
                 assetPattern: /^Quirewise-Desktop-.*-windows-arm64\.msi$/i,
-                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.0.0_%26_Desktop_v1.0.0/Quirewise-Desktop-1.0.0-windows-arm64.msi",
+                url: "https://github.com/Srishanth-023/quirewise/releases/download/Mobile_v1.1.0_%26_Desktop_v1.1.0/Quirewise-Desktop-1.1.0-windows-arm64.msi",
             }
         ]
     }
